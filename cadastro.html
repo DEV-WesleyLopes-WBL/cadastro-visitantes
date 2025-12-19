@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Novo Cadastro</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h2>Novo Cadastro</h2>
+</header>
+<nav class="menu">
+  
+  <a href="cadastro.html">Novo Cadastro</a>
+  <a href="listagem.html">Listagem</a>
+  <a href="index.html">Dashboard</a>
+</nav>
+
+<div class="container">
+
+  <div class="card">
+    <form id="formCadastro" onsubmit="cadastrar(event)">
+
+
+      <input id="local" placeholder="Local">
+      <input id="responsavel" placeholder="Responsável">
+      <input id="departamento" placeholder="Departamento">
+
+      <input id="data" type="date">
+      <input id="inicio" type="time">
+      <input id="fim" type="time">
+
+      <input id="nome" placeholder="Nome do Visitante">
+      <input id="documento" placeholder="CPF ou RG">
+
+      <button type="submit">Salvar Cadastro</button>
+
+    </form>
+  </div>
+
+</div>
+
+<script src="js/app.js"></script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    carregarCadastroParaEdicao();
+  });
+</script>
+
+</body>
+</html>

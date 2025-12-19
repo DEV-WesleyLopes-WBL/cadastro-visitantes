@@ -1,0 +1,203 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --cor-primaria: #50abe4;
+  --cor-fundo: #f4f6f8;
+  --cor-branco: #ffffff;
+  --cor-texto: #1f2d3d;
+  --fonte: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  font-family: var(--fonte);
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+}
+
+header {
+  background: var(--cor-primaria);
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 15px;
+}
+
+.card {
+  background: var(--cor-branco);
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* ======================
+   TABELA
+====================== */
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.tabela th {
+  background-color: var(--cor-primaria);
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+.tabela td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+/* ======================
+   STATUS VISUAL
+====================== */
+.status-select {
+  font-weight: bold;
+  border-radius: 6px;
+  padding: 6px;
+  border: none;
+}
+
+.status-select.a-confirmar {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.status-select.confirmado {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.status-select.recusado {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+button {
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+td button {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+}
+
+td button:first-child {
+  background-color: #ffc107;
+  color: #000;
+  margin-right: 5px;
+}
+
+label {
+  margin-right: 10px;
+}
+
+input[type="date"] {
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* ======================
+   MENU DE NAVEGAÇÃO
+====================== */
+.menu {
+  background-color: var(--cor-primaria);
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+  .menu {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* ======================
+   AJUSTES GERAIS
+====================== */
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card {
+  transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+button {
+  cursor: pointer;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  font-weight: bold;
+  background-color: var(--cor-primaria);
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Botão excluir */
+td button:last-child {
+  background-color: #dc3545;
+}
+
+/* Botão editar */
+td button:first-child {
+  background-color: #ffc107;
+  color: #000;
+}
+
+.tabela tr:hover {
+  background-color: #f1f7fc;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+
